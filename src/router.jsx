@@ -15,8 +15,5 @@ export const router = createBrowserRouter(
         { path: 'jogo/:id', element: <Jogo /> },
       ],
     },
-  ],
-   {
-    basename: import.meta.env.BASE_URL,
-  }
+  ]
 )
