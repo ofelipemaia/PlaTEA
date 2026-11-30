@@ -11,7 +11,7 @@ function Badges({ itens, cor }) {
   ))
 }
 
-export default function CartaoJogo({ jogo }) {
+export default function CartaoJogo({ jogo, onAbrir }) {
   const areas = jogo.areaConhecimento.filter((v) => !ehValorPadrao(v))
 
   const conteudos = jogo.conteudos.filter((v) => !ehValorPadrao(v))
@@ -40,7 +40,16 @@ export default function CartaoJogo({ jogo }) {
         <Badges itens={faixas} cor="purple" />
       </div>
 
-      <h3>{jogo.titulo}</h3>
+      <h3>
+        <button
+          type="button"
+          className="result-title-button"
+          aria-haspopup="dialog"
+          onClick={onAbrir}
+        >
+          {jogo.titulo}
+        </button>
+      </h3>
       <p className="result-author">{jogo.autores.join('; ')}</p>
       <p className="result-description">{jogo.descricao}</p>
 

@@ -282,6 +282,25 @@ input::placeholder {
   gap: 16px;
   text-align: left;
 }
+.search-bar select,
+.search-bar input[type="search"],
+.search-bar input[type="text"] {
+  background-color: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.search-bar select:hover,
+.search-bar input:hover {
+  border-color: #cbd5e1;
+}
+
+.search-bar select:focus-visible,
+.search-bar input:focus-visible {
+  border-color: var(--link);
+  outline: 3px solid #bfdbfe;
+  outline-offset: 0;
+}
 
 .search-form .button {
   min-height: 48px;
@@ -1114,11 +1133,37 @@ dd {
   align-items: start;
 }
 
-.pagina-jogo .cover-image {
+.pagina-jogo .cover-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 8px;
   width: 403px;
   height: 508px;
+}
+
+/* Imagem grande: ocupa a linha de cima inteira */
+.pagina-jogo .cover-main {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
   border-radius: 12px;
   object-fit: cover;
+}
+
+/* Três imagens menores, quadradas */
+.pagina-jogo .cover-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Placeholder menor nas miniaturas */
+.pagina-jogo .cover-thumb.cover-placeholder {
+  padding: 8px;
+  font-size: 12px;
 }
 
 .pagina-jogo .cover-placeholder {
@@ -1154,7 +1199,7 @@ dd {
   gap: 12px;
 }
 
-.pagina-jogo .game-header h1 {
+.pagina-jogo .game-header :is(h1, h2) {
   font-size: 32px;
   font-weight: 700;
   line-height: 44px;
@@ -1190,6 +1235,9 @@ dd {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
 }
 
 .pagina-jogo .game-facts > div {
@@ -1502,13 +1550,16 @@ dd {
 
 /* TELA DO JOGO: TABLETS */
 
-@media (max-width: 1100px) {
+
+ @media (max-width: 1100px) {
   .pagina-jogo .game-overview {
     grid-template-columns: minmax(280px, 34%) minmax(0, 1fr);
   }
 
-  .pagina-jogo .cover-image {
+  .pagina-jogo .cover-gallery {
     width: 100%;
+    height: auto;
+    aspect-ratio: 403 / 508;
   }
 
   .pagina-jogo .game-facts,
@@ -1537,9 +1588,9 @@ dd {
     grid-template-columns: 1fr;
   }
 
-  .pagina-jogo .cover-image {
-    max-width: 403px;
-    justify-self: center;
+  .pagina-jogo .cover-gallery {
+  max-width: 403px;
+  justify-self: center;
   }
 
   .pagina-jogo .section-guide {
@@ -1573,17 +1624,13 @@ dd {
     white-space: nowrap;
   }
 
-  .pagina-jogo .cover-image {
-    height: auto;
-    aspect-ratio: 403 / 508;
-  }
-
+  
   .pagina-jogo .game-card,
   .pagina-jogo .academic-card {
     padding: 20px;
   }
 
-  .pagina-jogo .game-header h1 {
+  .pagina-jogo .game-header :is(h1, h2) {
     font-size: 28px;
     line-height: 38px;
   }
@@ -1633,9 +1680,12 @@ dd {
 .footer-support-inner {
   display: flex;
   min-height: 80px;
+  flex-direction: column;
   align-items: center;
-  gap: 24px;
-  padding-block: 16px;
+  justify-content: center;
+  gap: 12px;
+  padding-block: 20px;
+  text-align: center;
 }
 
 .footer-support-label {
@@ -1648,6 +1698,7 @@ dd {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;   /* centraliza as logos entre si */
   gap: 16px 32px;
   margin: 0;
   padding: 0;
@@ -1671,8 +1722,7 @@ dd {
   }
 
   .footer-support-inner {
-    flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 16px;
     padding-block: 20px;
   }
@@ -1722,4 +1772,118 @@ dd {
   margin: 0;
   font-size: 18px;
   letter-spacing: -0.01em;
+}
+
+/* TÍTULO CLICÁVEL NOS RESULTADOS */
+
+.result-title-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.result-title-button:hover {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+
+/* OVERLAY DO JOGO */
+
+.modal-jogo {
+  width: min(1120px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: var(--background);
+  color: var(--text);
+  box-shadow: 0 24px 64px rgb(15 23 42 / 30%);
+  overflow: hidden;
+}
+
+.modal-jogo::backdrop {
+  background: rgb(15 23 42 / 60%);
+}
+
+body:has(dialog.modal-jogo[open]) {
+  overflow: hidden;
+}
+
+.modal-jogo__corpo {
+  display: flex;
+  max-height: calc(100dvh - 32px);
+  flex-direction: column;
+}
+
+.modal-jogo__topo,
+.modal-jogo__rodape {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--surface);
+}
+
+.modal-jogo__topo {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-jogo__rodape {
+  justify-content: flex-end;
+  border-top: 1px solid var(--border);
+}
+
+.modal-jogo__x {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.modal-jogo__x:hover {
+  background: var(--soft);
+}
+
+.modal-jogo__conteudo {
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.pagina-jogo--modal {
+  padding: 0;
+}
+
+@media (max-width: 560px) {
+  .modal-jogo__topo,
+  .modal-jogo__rodape {
+    padding: 12px 16px;
+  }
+
+  .modal-jogo__conteudo {
+    padding: 16px;
+  }
+
+  .modal-jogo__rodape {
+    flex-direction: column-reverse;
+  }
+
+  .modal-jogo__rodape .button {
+    width: 100%;
+  }
 }

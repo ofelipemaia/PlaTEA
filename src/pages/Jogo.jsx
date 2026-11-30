@@ -2,9 +2,10 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import jogos from '../data/jogos_educativos.json'
 import ConteudosApoio from '../components/ConteudosApoio'
-import { IconeLinkExterno, IconeSeta } from '../components/Icones'
+import ResumoJogo from '../components/ResumoJogo'
+import { IconeSeta } from '../components/Icones'
 import { ehValorPadrao } from '../utils/filtros'
-import { urlPublica } from '../utils/urlPublica'
+import { listaOuNaoInformado, semPadrao } from '../utils/formatarJogo'
 
 const SECOES = [
   { id: 'caracteristicas', titulo: 'Características educacionais' },
@@ -12,19 +13,9 @@ const SECOES = [
   { id: 'publico', titulo: 'Perfil do público-alvo' },
   { id: 'acessibilidade', titulo: 'Interação e acessibilidade' },
   { id: 'evidencias', titulo: 'Evidências científicas' },
-  { id: 'galeria', titulo: 'Imagens do Jogo' },
 ]
 
 // ---------- Funções auxiliares ----------
-
-const semPadrao = (lista) => lista.filter((valor) => !ehValorPadrao(valor))
-
-function listaOuNaoInformado(lista) {
-  const valores = semPadrao(lista)
-  return valores.length > 0 ? valores.join(', ') : 'Não informado'
-}
-
-const temLink = (valor) => /^https?:\/\//.test(valor)
 
 function formatarSuporte(valor) {
   if (ehValorPadrao(valor)) return 'Não informado'
@@ -104,9 +95,7 @@ function JogoNaoEncontrado({ id }) {
 // ---------- Página ----------
 
 function DetalhesJogo({ jogo }) {
-  const galeria = jogo.galeria ?? []
-  const secoes = SECOES.filter((s) => s.id !== 'galeria' || galeria.length > 0)
-  const [ativa, setAtiva] = useSecaoAtiva(secoes.map((s) => s.id).join('|'))
+  const [ativa, setAtiva] = useSecaoAtiva(SECOES.map((s) => s.id).join('|'))
 
   useEffect(() => {
     const tituloAnterior = document.title
@@ -118,20 +107,12 @@ function DetalhesJogo({ jogo }) {
 
   const faixas = semPadrao(jogo.faixasEtarias)
   const idadeConhecida = !ehValorPadrao(jogo.idade)
-  const faixaEtaria =
-    faixas.length > 0
-      ? faixas.join(', ') + (idadeConhecida ? ` (${jogo.idade})` : '')
-      : idadeConhecida
-        ? jogo.idade
-        : 'Não informado'
 
   const detalheIdade = idadeConhecida
     ? faixas.join(', ')
     : faixas.length > 0
       ? 'Idade não informada'
       : ''
-
-  const totalRecursos = jogo.recursosAcessibilidade.length
 
   return (
     <div className="pagina-jogo">
@@ -149,92 +130,7 @@ function DetalhesJogo({ jogo }) {
           <span aria-current="page">{jogo.titulo}</span>
         </nav>
 
-        <div className="game-overview">
-          {jogo.imagem ? (
-            <img
-              className="cover-image"
-              src={urlPublica(jogo.imagem)}
-              alt={`Capa do jogo ${jogo.titulo}`}
-            />
-          ) : (
-            <div className="cover-image cover-placeholder">
-              Capa do jogo não disponível
-            </div>
-          )}
-
-          <article className="game-card">
-            <div className="game-header">
-              <h1>{jogo.titulo}</h1>
-
-              <div className="byline">
-                <span className="year-badge">{jogo.ano}</span>
-                <span>{jogo.autores.join('; ')}</span>
-              </div>
-
-              <p className="game-summary">{jogo.descricao}</p>
-            </div>
-
-            <dl className="game-facts">
-              <div>
-                <dt>Plataformas</dt>
-                <dd>{listaOuNaoInformado(jogo.plataformas)}</dd>
-              </div>
-              <div>
-                <dt>Faixa etária</dt>
-                <dd>{faixaEtaria}</dd>
-              </div>
-              <div>
-                <dt>Nível educacional</dt>
-                <dd>{listaOuNaoInformado(jogo.nivelEducacional)}</dd>
-              </div>
-              <div>
-                <dt>Recursos de acessibilidade</dt>
-                <dd>
-                  {totalRecursos}{' '}
-                  {totalRecursos === 1 ? 'recurso descrito' : 'recursos descritos'}
-                </dd>
-              </div>
-            </dl>
-
-            <div className="access-block">
-              <h2>Acesso ao Jogo</h2>
-
-              <div className="action-row">
-                {temLink(jogo.linkAcesso) ? (
-                  <a
-                    className="primary-action"
-                    href={jogo.linkAcesso}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Acessar Jogo
-                    <IconeLinkExterno />
-                  </a>
-                ) : (
-                  <span className="primary-action is-disabled" aria-disabled="true">
-                    Acesso indisponível
-                  </span>
-                )}
-
-                {temLink(jogo.linkArtigo) && (
-                  <a
-                    className="secondary-action"
-                    href={jogo.linkArtigo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Ler artigo científico
-                    <IconeLinkExterno />
-                  </a>
-                )}
-              </div>
-
-              {!temLink(jogo.linkAcesso) && (
-                <p className="access-note">{jogo.linkAcesso}</p>
-              )}
-            </div>
-          </article>
-        </div>
+        <ResumoJogo jogo={jogo} />
       </section>
 
       {/* CONTEÚDO ACADÊMICO */}
@@ -243,7 +139,7 @@ function DetalhesJogo({ jogo }) {
           <h2>Ir para</h2>
 
           <nav className="guide-links">
-            {secoes.map(({ id, titulo }) => (
+            {SECOES.map(({ id, titulo }) => (
               <a
                 key={id}
                 href={`#${id}`}
@@ -346,16 +242,6 @@ function DetalhesJogo({ jogo }) {
           <Secao id="evidencias" titulo="Evidências científicas">
             <Lista itens={jogo.evidenciasCientificas} />
           </Secao>
-
-          {galeria.length > 0 && (
-            <Secao id="galeria" titulo="Imagens do Jogo">
-              <div className="game-gallery">
-                {galeria.map((imagem) => (
-                  <img key={imagem.src} src={urlPublica(imagem.src)} alt={imagem.alt} />
-                ))}
-              </div>
-            </Secao>
-          )}
         </article>
       </div>
 

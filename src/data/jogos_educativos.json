@@ -3,7 +3,12 @@
     "id": "J1",
     "titulo": "Ludo Educativo Primeiros Passos",
     "ano": 2019,
-    "imagem": null,
+    "imagem": "assets/jogos/j01/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j01/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j01/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j01/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponibilizado na Web, em computadores e tablets, e aborda o reconhecimento de letras, sílabas e palavras, com o objetivo de apoiar a alfabetização infantil. Desenvolve percepção visual, coordenação motora fina, consciência fonológica e raciocínio lógico por meio de atividades de arrastar e soltar, personalização de personagens e progressão por fases com recompensas.",
     "plataformas": [
       "Aplicação Web",
@@ -67,7 +72,12 @@
     "id": "J2",
     "titulo": "Jecripe 2",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j02/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j02/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j02/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j02/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Utiliza notebook e fones de ouvido para desenvolver o vocabulário receptivo de estudantes atendidos pelo AEE. Trabalha atenção, memória, imitação, percepção sensorial, coordenação motora e consciência fonológica por meio de atividades de identificação, categorização e associação entre imagens e sons, distribuídas em três ambientes: sítio, apartamento e praia.",
     "plataformas": [
       "Notebook",
@@ -134,7 +144,12 @@
     "id": "J3",
     "titulo": "VidAut (Vida do Autista)",
     "ano": 2025,
-    "imagem": null,
+    "imagem": "assets/jogos/j03/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j03/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j03/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j03/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponibilizada para dispositivos móveis, aborda higiene pessoal e autocuidado, buscando desenvolver autonomia e independência nas atividades cotidianas. Estimula atenção, comunicação e autorregulação por meio da exploração de ambientes domésticos e escolares e de minijogos de associação entre dicas e imagens.",
     "plataformas": [
       "Dispositivos móveis"
@@ -193,7 +208,12 @@
     "id": "J4",
     "titulo": "Jogo não nomeado",
     "ano": 2019,
-    "imagem": null,
+    "imagem": "assets/jogos/j04/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j04/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j04/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j04/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis e Android, trabalha o reconhecimento de emoções em situações cotidianas, visando desenvolver habilidades socioemocionais em crianças com TEA. Estimula reconhecimento facial, interpretação social, raciocínio lógico e comunicação por meio de atividades progressivas de identificação, associação, contextualização e sequenciamento de emoções.",
     "plataformas": [
       "Dispositivos móveis",
@@ -254,7 +274,12 @@
     "id": "J5",
     "titulo": "Aventuras Digitais Matemáticas",
     "ano": 2025,
-    "imagem": null,
+    "imagem": "assets/jogos/j05/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j05/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j05/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j05/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Aborda numerais e operações de adição e subtração, buscando promover autonomia, curiosidade e interesse pela aprendizagem matemática. Desenvolve raciocínio lógico, coordenação motora, interação social e autoconfiança por meio da manipulação de blocos digitais, missões, progressão por níveis e sistema de recompensas.",
     "plataformas": [
       "Não informado"
@@ -315,7 +340,12 @@
     "id": "J6",
     "titulo": "TEAGRAM",
     "ano": 2025,
-    "imagem": null,
+    "imagem": "assets/jogos/j06/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j06/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j06/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j06/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis e tablets, trabalha noções matemáticas, percepção espacial e raciocínio lógico, visando desenvolver habilidades matemáticas iniciais. Estimula coordenação motora fina, percepção visual e resolução de problemas por meio de atividades de arrastar e soltar, organizadas em quatro níveis progressivos.",
     "plataformas": [
       "Dispositivos móveis",
@@ -379,7 +409,12 @@
     "id": "J7",
     "titulo": "Para que serve?",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j07/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j07/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j07/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j07/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível na Web, Android e Windows, aborda higiene, alimentação e cuidados pessoais, com foco na aprendizagem de habilidades da vida diária. Desenvolve autonomia, autoconfiança, coordenação motora e associação entre objetos e suas funções por meio de atividades de arrastar e soltar.",
     "plataformas": [
       "Aplicação Web",
@@ -446,7 +481,12 @@
     "id": "J8",
     "titulo": "Conhecendo os Animais",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j08/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j08/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j08/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j08/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Trabalha a identificação e as características dos animais, buscando desenvolver habilidades de pareamento e associação entre formas, palavras e sons em crianças autistas. Estimula comparação, classificação, percepção auditiva e coordenação motora por meio de três fases: sons, animais e nomes.",
     "plataformas": [
       "Não informado"
@@ -506,7 +546,12 @@
     "id": "J9",
     "titulo": "Explorando as Estações (ou “Conhecendo as Estações”)",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j09/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j09/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j09/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j09/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "A plataforma multiplataforma aborda as estações do ano e os fenômenos sazonais, visando desenvolver a capacidade de reconhecer suas características. Trabalha comparação, classificação e identificação por meio de atividades de arrastar e soltar, organizadas nos módulos conhecer, parear e associar.",
     "plataformas": [
       "Aplicação multiplataforma"
@@ -568,7 +613,12 @@
     "id": "J10",
     "titulo": "Material Dourado Digital (MDD)",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j10/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j10/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j10/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j10/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para computadores e dispositivos móveis com tela sensível ao toque, o jogo aborda o sistema de numeração decimal e o valor posicional. Busca ensinar conceitos matemáticos por meio de representações concretas e simbólicas, desenvolvendo raciocínio lógico-matemático, coordenação motora e compreensão numérica. Utiliza atividades de arrastar e soltar, duplo clique, agrupamento de unidades e dezenas e recompensas visuais e sonoras.",
     "plataformas": [
       "Versão desktop",
@@ -630,7 +680,12 @@
     "id": "J11",
     "titulo": "ArrasTE-A",
     "ano": 2022,
-    "imagem": null,
+    "imagem": "assets/jogos/j11/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j11/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j11/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j11/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível na Web, em computadores e tablets, trabalha formas geométricas, cores, tamanhos e reconhecimento de elementos, apoiando as atividades desenvolvidas no AEE. Estimula percepção visual e auditiva, concentração e coordenação motora fina por meio de atividades de pareamento, associação e pintura de objetos.",
     "plataformas": [
       "Aplicação Web",
@@ -696,7 +751,12 @@
     "id": "J12",
     "titulo": "RepeTEA (executado na plataforma T-TEA)",
     "ano": 2022,
-    "imagem": null,
+    "imagem": "assets/jogos/j12/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j12/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j12/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j12/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Utiliza chão interativo, projetor, computador e câmera para desenvolver jogos digitais ativos e atividades motoras fundamentadas nos princípios da ABA. Busca estimular memória de curto prazo, concentração e coordenação motora por meio da memorização de sequências de figuras geométricas projetadas no chão, exigindo deslocamento físico dos participantes.",
     "plataformas": [
       "Plataforma de chão interativo",
@@ -756,7 +816,12 @@
     "id": "J13",
     "titulo": "Jogo não nomeado",
     "ano": 2022,
-    "imagem": null,
+    "imagem": "assets/jogos/j13/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j13/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j13/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j13/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis, aborda vestuário e habilidades de autocuidado, visando desenvolver autonomia nas atividades da vida diária. Trabalha atenção e independência por meio de atividades de escolha de roupas conforme a estação do ano ou situações específicas.",
     "plataformas": [
       "Dispositivos móveis"
@@ -811,7 +876,12 @@
     "id": "J14",
     "titulo": "Meu Jardim de Emoções",
     "ano": 2021,
-    "imagem": null,
+    "imagem": "assets/jogos/j14/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j14/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j14/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j14/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível na Web, em computadores e tablets, aborda emoções básicas e expressões faciais, buscando desenvolver habilidades emocionais em crianças e adolescentes com autismo. Estimula inteligência emocional, reconhecimento facial e competências socioemocionais por meio da interpretação de animações e seleção das emoções correspondentes.",
     "plataformas": [
       "Aplicação Web",
@@ -870,7 +940,12 @@
     "id": "J15",
     "titulo": "Strong",
     "ano": 2021,
-    "imagem": null,
+    "imagem": "assets/jogos/j15/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j15/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j15/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j15/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis com tela sensível ao toque, trabalha cores, números, formas geométricas, emoções e comunicação de necessidades, visando aprimorar aprendizagem, comunicação e autonomia. Desenvolve planejamento, concentração, raciocínio, atenção, percepção e memória por meio de atividades baseadas nos métodos TEACCH e PECS, com pareamento de imagens e progressão sequencial.",
     "plataformas": [
       "Dispositivos móveis com tela sensível ao toque (touchscreen)"
@@ -937,7 +1012,12 @@
     "id": "J16",
     "titulo": "Zow Learning",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j16/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j16/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j16/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j16/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Utiliza dispositivos móveis, Android e óculos de realidade virtual para apoiar intervenções terapêuticas de pessoas com deficiência. Aborda cores, letras, formas, animais, emoções e outros estímulos, desenvolvendo repertório comportamental e habilidades cognitivas. Fundamenta-se nos princípios da ABA e do Treino de Tentativas Discretas (DTT), utilizando ambientes 3D, hierarquia de dicas e reforços positivos.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1007,7 +1087,12 @@
     "id": "J17",
     "titulo": "LetRA",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j17/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j17/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j17/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j17/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Utiliza realidade aumentada em dispositivos móveis, associada a um livro didático físico, para trabalhar o alfabeto e a correspondência entre letras e sons. Busca desenvolver habilidades de alfabetização, reconhecimento de letras, consciência fonológica e vocabulário por meio de modelos 3D animados, apresentação de sons e desafios de identificação.",
     "plataformas": [
       "Tecnologia de Realidade Aumentada (RA)",
@@ -1073,7 +1158,12 @@
     "id": "J18",
     "titulo": "ABC Autismo Animai",
     "ano": 2019,
-    "imagem": null,
+    "imagem": "assets/jogos/j18/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j18/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j18/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j18/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para Android e iOS, a plataforma aborda leitura e escrita contextualizadas em animais domésticos e habitats, visando desenvolver habilidades de alfabetização em crianças com autismo. Estimula coordenação motora fina, percepção visual, categorização e formação de palavras por meio de atividades de pareamento, quebra-cabeças e formação de sílabas e palavras.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1137,7 +1227,12 @@
     "id": "J19",
     "titulo": "Brainy Mouse (BM)",
     "ano": 2018,
-    "imagem": null,
+    "imagem": "assets/jogos/j19/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j19/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j19/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j19/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível em dispositivos móveis e na Web, aborda leitura, escrita, nutrição e alimentação saudável, buscando estimular o desenvolvimento da linguagem. Desenvolve coordenação motora fina, integração sensorial, percepção visual e autonomia por meio de cenários de restaurantes temáticos, coleta de sílabas e formação de palavras.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1208,7 +1303,12 @@
     "id": "J20",
     "titulo": "ACA (Aprendendo com Comunicação Alternativa)",
     "ano": 2018,
-    "imagem": null,
+    "imagem": "assets/jogos/j20/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j20/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j20/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j20/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para smartphones e tablets, trabalha letras, sílabas, palavras, higiene e autocuidado, buscando familiarizar as crianças com atividades e rotinas cotidianas. Estimula comunicação, compreensão leitora, reconhecimento de objetos e coordenação motora por meio de atividades de clicar, arrastar e parear imagens, organizadas em seis níveis progressivos.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1284,7 +1384,12 @@
     "id": "J21",
     "titulo": "ACA (Aprendendo com Comunicação Alternativa)",
     "ano": 2019,
-    "imagem": null,
+    "imagem": "assets/jogos/j21/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j21/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j21/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j21/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis e Android, aborda alfabetização, vocabulário e atividades cotidianas, visando desenvolver a nomeação de objetos, o reconhecimento do alfabeto e a formação de palavras. Trabalha consciência fonológica, ampliação do vocabulário e comunicação alternativa por meio de cinco níveis progressivos de atividades de reconhecimento, associação e leitura.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1351,7 +1456,12 @@
     "id": "J22",
     "titulo": "K-HUNTERS (abreviação de Knowledgemon Hunters)",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j22/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j22/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j22/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j22/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Utiliza dispositivos móveis, geoprocessamento, realidade aumentada e realidade virtual para trabalhar vogais e conteúdos educacionais mediados por objetos de aprendizagem. Busca apoiar o ensino-aprendizagem e estimular a interação social, desenvolvendo habilidades cognitivas, comunicação e colaboração.",
     "plataformas": [
       "Aplicativo para dispositivos móveis",
@@ -1418,7 +1528,12 @@
     "id": "J23",
     "titulo": "Emotismo",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j23/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j23/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j23/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j23/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis e Android, aborda a identificação e a expressão de emoções básicas, visando desenvolver o reconhecimento e a representação de expressões faciais. Estimula comunicação emocional, percepção visual e autonomia por meio de atividades de reconhecimento, imitação facial com inteligência artificial e identificação de emoções.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1476,7 +1591,12 @@
     "id": "J24",
     "titulo": "Michelzinho",
     "ano": 2019,
-    "imagem": null,
+    "imagem": "assets/jogos/j24/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j24/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j24/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j24/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível para dispositivos móveis e Android, trabalha competências socioemocionais e emoções básicas, buscando desenvolver habilidades emocionais e sociais em pessoas com TEA. Estimula reconhecimento facial, expressão de sentimentos e interação social por meio de 50 fases temáticas que utilizam câmera e visão computacional para identificar e classificar expressões faciais.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1537,7 +1657,12 @@
     "id": "J25",
     "titulo": "ODS Adventure",
     "ano": 2025,
-    "imagem": null,
+    "imagem": "assets/jogos/j25/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j25/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j25/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j25/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "O jogo é disponibilizado em plataforma web, com foco no ensino dos Objetivos de Desenvolvimento Sustentável (ODS) e no desenvolvimento do pensamento computacional. Por meio de missões em estilo RPG, os jogadores planejam sequências de movimentos para controlar personagens, resolver desafios e avançar de fase, desenvolvendo habilidades de planejamento, raciocínio lógico, organização espacial e resolução de problemas.",
     "plataformas": [
       "Multiplataforma",
@@ -1603,7 +1728,12 @@
     "id": "J26",
     "titulo": "ABC Autismo Frutas",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j26/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j26/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j26/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j26/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "O jogo é disponibilizado para dispositivos móveis Android e iOS e tem como foco a alfabetização contextualizada em frutas, promovendo a autonomia na aprendizagem. Organizado em quatro níveis progressivos, apresenta atividades de associação, categorização, pareamento, quebra-cabeças e formação de palavras, desenvolvendo coordenação motora fina, percepção visual, leitura e escrita.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1668,7 +1798,12 @@
     "id": "J27",
     "titulo": "LetraMundo",
     "ano": 2024,
-    "imagem": null,
+    "imagem": "assets/jogos/j27/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j27/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j27/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j27/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "Disponível na Web, destinada a desktops, aborda o reconhecimento de vogais, consoantes, sílabas, palavras e frases, com o objetivo de favorecer a alfabetização e a inclusão educacional de crianças com TEA. Suas atividades envolvem associação entre fonemas e grafemas, formação de palavras e frases por meio de quebra-cabeças e progressão em 100 fases. Desenvolve habilidades de comunicação, expressão, percepção visual, associação fonética, coordenação motora fina e raciocínio lógico.",
     "plataformas": [
       "Aplicação Web",
@@ -1736,7 +1871,12 @@
     "id": "J28",
     "titulo": "AutiBots",
     "ano": 2022,
-    "imagem": null,
+    "imagem": "assets/jogos/j28/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j28/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j28/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j28/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "O jogo é desenvolvido para dispositivos móveis Android e trabalha conteúdos como cores, formas, direções, memória, expressões faciais e letras. Seu objetivo é estimular a coordenação motora, a lateralidade, a percepção visual, a linguagem e as funções executivas. Apresenta uma mecânica de corrida infinita, na qual o jogador controla um robô para desviar de obstáculos e alcançar objetivos, utilizando botões ou movimentos na tela. Inclui coleta de moedas, personagens personalizáveis e pontuação por estrelas.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1807,7 +1947,12 @@
     "id": "J29",
     "titulo": "LIA (Letramento Interativo para Autistas)",
     "ano": 2017,
-    "imagem": null,
+    "imagem": "assets/jogos/j29/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j29/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j29/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j29/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "O jogo, disponível para dispositivos móveis Android, tem como foco o sequenciamento de fatos e a construção de narrativas, visando desenvolver habilidades de comunicação, interpretação, verbalização, imaginação e raciocínio lógico. A dinâmica consiste em selecionar e arrastar imagens para um campo de texto, formando frases que são organizadas progressivamente em uma narrativa.",
     "plataformas": [
       "Dispositivos móveis",
@@ -1873,7 +2018,12 @@
     "id": "J30",
     "titulo": "Mundo das Letras",
     "ano": 2020,
-    "imagem": null,
+    "imagem": "assets/jogos/j30/capa.png",
+    "galeria": [
+      { "src": "assets/jogos/j30/tela-1.png", "alt": "Descrição da tela 1" },
+      { "src": "assets/jogos/j30/tela-2.png", "alt": "Descrição da tela 2" },
+      { "src": "assets/jogos/j30/tela-3.png", "alt": "Descrição da tela 3" }
+    ],
     "descricao": "O jogo é disponibilizado para dispositivos móveis e tablets, com foco no princípio alfabético e na correspondência entre grafemas e fonemas. Seu objetivo é apoiar a alfabetização de pessoas autistas por meio de atividades de reconhecimento de letras e associação entre seus sons e os sons iniciais das palavras. Organizado em quatro mundos, contempla as 26 letras do alfabeto e inclui uma atividade bônus com palavras em Tupi-Guarani. Desenvolve consciência fonológica, vocabulário, coordenação motora fina e intenção comunicativa.",
     "plataformas": [
       "Dispositivos móveis",
