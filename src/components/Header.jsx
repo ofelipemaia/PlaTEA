@@ -1,11 +1,12 @@
 import { Link, NavLink } from 'react-router'
+import { urlPublica } from '../utils/urlPublica'
 
 export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
         <Link className="brand" to="/" aria-label="PlaTEA+, início">
-          <span className="brand-mark" aria-hidden="true">▣</span>
+          <img className="brand-mark" src={urlPublica('assets/logo.svg')} alt="" />
           PlaTEA+
         </Link>
 

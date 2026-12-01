@@ -160,14 +160,12 @@ small,
 }
 
 .brand-mark {
-  display: grid;
-  width: 28px;
-  height: 28px;
-  place-items: center;
-  border-radius: 7px;
-  background: var(--text);
-  color: white;
-  font-size: 20px;
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px; /* o SVG é quadrado; o CSS arredonda os cantos */
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .main-nav {
@@ -247,7 +245,7 @@ input::placeholder {
 .hero {
   max-width: 850px;
   margin-inline: auto;
-  padding: 56px 0 72px;
+  padding: 60px 0 90px;
   text-align: center;
 }
 
@@ -281,25 +279,6 @@ input::placeholder {
   align-items: end;
   gap: 16px;
   text-align: left;
-}
-.search-bar select,
-.search-bar input[type="search"],
-.search-bar input[type="text"] {
-  background-color: var(--surface);
-  border-color: var(--border);
-  color: var(--text);
-}
-
-.search-bar select:hover,
-.search-bar input:hover {
-  border-color: #cbd5e1;
-}
-
-.search-bar select:focus-visible,
-.search-bar input:focus-visible {
-  border-color: var(--link);
-  outline: 3px solid #bfdbfe;
-  outline-offset: 0;
 }
 
 .search-form .button {
@@ -464,6 +443,27 @@ input::placeholder {
 
 .search-bar input {
   flex: 1;
+}
+
+/* Barra de pesquisa da tela de resultados: mesmas cores da tela principal */
+.search-bar select,
+.search-bar input[type="search"],
+.search-bar input[type="text"] {
+  background-color: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.search-bar select:hover,
+.search-bar input:hover {
+  border-color: #cbd5e1;
+}
+
+.search-bar select:focus-visible,
+.search-bar input:focus-visible {
+  border-color: var(--link);
+  outline: 3px solid #bfdbfe;
+  outline-offset: 0;
 }
 
 .results-layout {
@@ -1199,6 +1199,7 @@ dd {
   gap: 12px;
 }
 
+/* No overlay o título é h2; na página do jogo é h1 */
 .pagina-jogo .game-header :is(h1, h2) {
   font-size: 32px;
   font-weight: 700;
@@ -1235,9 +1236,6 @@ dd {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 24px;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 20px;
 }
 
 .pagina-jogo .game-facts > div {
@@ -1250,6 +1248,7 @@ dd {
 
 .pagina-jogo .game-facts dt {
   font-size: 16px;
+  font-weight: 700;
   line-height: 20px;
 }
 
@@ -1550,8 +1549,7 @@ dd {
 
 /* TELA DO JOGO: TABLETS */
 
-
- @media (max-width: 1100px) {
+@media (max-width: 1100px) {
   .pagina-jogo .game-overview {
     grid-template-columns: minmax(280px, 34%) minmax(0, 1fr);
   }
@@ -1589,8 +1587,8 @@ dd {
   }
 
   .pagina-jogo .cover-gallery {
-  max-width: 403px;
-  justify-self: center;
+    max-width: 403px;
+    justify-self: center;
   }
 
   .pagina-jogo .section-guide {
@@ -1624,7 +1622,6 @@ dd {
     white-space: nowrap;
   }
 
-  
   .pagina-jogo .game-card,
   .pagina-jogo .academic-card {
     padding: 20px;
@@ -1698,7 +1695,7 @@ dd {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;   /* centraliza as logos entre si */
+  justify-content: center; /* centraliza as logos entre si */
   gap: 16px 32px;
   margin: 0;
   padding: 0;
@@ -1737,18 +1734,21 @@ dd {
 }
 
 .hero .hero-logo {
-  margin-bottom: 24px;
-  font-size: clamp(40px, 6vw, 64px);
+  margin-bottom: 20px;
+  font-size: clamp(28px, 4vw, 44px);   /* antes: clamp(40px, 6vw, 64px) */
   font-weight: 900;
   line-height: 1;
   letter-spacing: -0.03em;
 }
 
 .hero-logo .brand-mark {
-  width: 1.2em;
-  height: 1.2em;
-  border-radius: 0.22em;
-  font-size: 0.7em;
+  width: 1.47em;      /* símbolo ~1,9x a altura das letras, como na imagem */
+  height: 1.47em;
+  border-radius: 0;
+}
+
+.hero-logo .logo {
+  gap: 0.16em;        /* espaço entre o símbolo e o texto */
 }
 
 /* Título no lugar da logo, no menu superior */
@@ -1770,7 +1770,7 @@ dd {
 /* Título da seção Conteúdos de apoio (Home e tela do jogo) */
 #titulo-apoio {
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   letter-spacing: -0.01em;
 }
 

@@ -46,10 +46,15 @@ export default function Home() {
   return (
     <>
       <section className="hero" aria-labelledby="titulo">
-        {/* <h1 id="titulo">
-          Plataforma de Jogos Educacionais
-        </h1> */}
+      {/* antes 
+      <h1 id="titulo">
+        Plataforma de Jogos Educacionais
+      </h1>*/}
+
+      {/* depois */}
+      <h1 id="titulo" className="hero-logo">
         <Logo />
+    </h1>
 
         <p className="hero-description">
           Encontre e selecione jogos educacionais para estudantes com TEA, considerando suas necessidades e especificidades. 
