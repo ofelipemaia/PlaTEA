@@ -1,7 +1,9 @@
+import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import jogos from '../data/jogos_educativos.json'
 import FiltrosJogos from '../components/FiltrosJogos'
 import CartaoJogo from '../components/CartaoJogo'
+import ModalJogo from '../components/ModalJogo'
 import Paginacao from '../components/Paginacao'
 import {
   GRUPOS_FILTRO,
@@ -20,6 +22,7 @@ const GRUPOS = GRUPOS_FILTRO.map((grupo) => ({
 
 export default function Resultados() {
   const [params, setParams] = useSearchParams()
+  const [jogoAberto, setJogoAberto] = useState(null)
 
   const q = params.get('q') ?? ''
   const categoria = params.get('categoria') ?? ''
@@ -125,7 +128,6 @@ export default function Resultados() {
           />
           <button className="button" type="submit">Pesquisar</button>
         </form>
-        <a href="#filtros">Pesquisa avançada</a>
       </div>
 
       <div className="results-layout">
@@ -175,7 +177,11 @@ export default function Resultados() {
           {visiveis.length > 0 ? (
             <div className="result-list">
               {visiveis.map((jogo) => (
-                <CartaoJogo key={jogo.id} jogo={jogo} />
+                <CartaoJogo
+                  key={jogo.id}
+                  jogo={jogo}
+                  onAbrir={() => setJogoAberto(jogo)}
+                />
               ))}
             </div>
           ) : (
@@ -192,6 +198,10 @@ export default function Resultados() {
           />
         </section>
       </div>
+
+      {jogoAberto && (
+        <ModalJogo jogo={jogoAberto} aoFechar={() => setJogoAberto(null)} />
+      )}
     </>
   )
 }

@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap");
 
 :root {
-  --background: #f8fafc;
+  --background: #f7f8f3;
   --surface: #ffffff;
   --text: #0f172a;
   --muted: #475569;
@@ -140,7 +140,7 @@ small,
 
 .header-inner {
   display: flex;
-  min-height: 80px;
+  min-height: 68px;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
@@ -160,14 +160,12 @@ small,
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
   width: 32px;
   height: 32px;
-  place-items: center;
-  border-radius: 7px;
-  background: var(--text);
-  color: white;
-  font-size: 20px;
+  border-radius: 8px; /* o SVG é quadrado; o CSS arredonda os cantos */
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .main-nav {
@@ -239,41 +237,45 @@ input::placeholder {
 }
 
 .field > label {
-  color: var(--muted);
-  font-size: 12px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .hero {
   max-width: 850px;
   margin-inline: auto;
-  padding: 112px 0 72px;
+  padding: 60px 0 90px;
   text-align: center;
 }
 
 .hero h1 {
-  font-size: clamp(32px, 3.4vw, 48px);
-  line-height: 1.05;
+  font-size: clamp(26px, 2.6vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
 }
 
 .hero-description {
   max-width: 800px;
   margin: 0 auto 36px;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.45;
 }
 
 .search-help {
+  margin-top: 20px;
   margin-bottom: 24px;
   text-align: left;
 }
 
 .search-help p {
   margin-bottom: 4px;
+  font-size: 14px;
 }
 
 .search-form {
   display: grid;
-  grid-template-columns: 160px minmax(0, 1fr) auto;
+  grid-template-columns: 240px minmax(0, 1fr) auto;
   align-items: end;
   gap: 16px;
   text-align: left;
@@ -281,6 +283,39 @@ input::placeholder {
 
 .search-form .button {
   min-height: 48px;
+}
+
+.search-form select,
+.search-form input[type="search"] {
+  border-color: var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  color: var(--text);
+  font-size: 15px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.search-form select:hover,
+.search-form input[type="search"]:hover {
+  border-color: #cbd5e1;
+}
+
+.search-form select:focus-visible,
+.search-form input[type="search"]:focus-visible {
+  border-color: var(--link);
+  outline: 3px solid #bfdbfe;
+  outline-offset: 0;
+}
+
+/* Seta própria no select, no lugar da seta nativa do navegador */
+.search-form select {
+  padding-right: 44px;
+  font-weight: 500;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
 }
 
 .section {
@@ -297,6 +332,7 @@ input::placeholder {
 
 .section-heading h2 {
   margin: 0;
+  font-size: 20px;
 }
 
 .card-grid {
@@ -407,6 +443,27 @@ input::placeholder {
 
 .search-bar input {
   flex: 1;
+}
+
+/* Barra de pesquisa da tela de resultados: mesmas cores da tela principal */
+.search-bar select,
+.search-bar input[type="search"],
+.search-bar input[type="text"] {
+  background-color: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.search-bar select:hover,
+.search-bar input:hover {
+  border-color: #cbd5e1;
+}
+
+.search-bar select:focus-visible,
+.search-bar input:focus-visible {
+  border-color: var(--link);
+  outline: 3px solid #bfdbfe;
+  outline-offset: 0;
 }
 
 .results-layout {
@@ -866,7 +923,7 @@ dd {
   }
 
   .hero {
-    padding-top: 80px;
+    padding-top: 60px;
   }
 
   .results-layout {
@@ -915,11 +972,11 @@ dd {
   }
 
   .hero {
-    padding: 56px 0;
+    padding: 32px 0 56px;
   }
 
   .hero-description {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .search-form,
@@ -1076,11 +1133,37 @@ dd {
   align-items: start;
 }
 
-.pagina-jogo .cover-image {
+.pagina-jogo .cover-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 8px;
   width: 403px;
   height: 508px;
+}
+
+/* Imagem grande: ocupa a linha de cima inteira */
+.pagina-jogo .cover-main {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
   border-radius: 12px;
   object-fit: cover;
+}
+
+/* Três imagens menores, quadradas */
+.pagina-jogo .cover-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Placeholder menor nas miniaturas */
+.pagina-jogo .cover-thumb.cover-placeholder {
+  padding: 8px;
+  font-size: 12px;
 }
 
 .pagina-jogo .cover-placeholder {
@@ -1116,7 +1199,8 @@ dd {
   gap: 12px;
 }
 
-.pagina-jogo .game-header h1 {
+/* No overlay o título é h2; na página do jogo é h1 */
+.pagina-jogo .game-header :is(h1, h2) {
   font-size: 32px;
   font-weight: 700;
   line-height: 44px;
@@ -1164,6 +1248,7 @@ dd {
 
 .pagina-jogo .game-facts dt {
   font-size: 16px;
+  font-weight: 700;
   line-height: 20px;
 }
 
@@ -1469,8 +1554,10 @@ dd {
     grid-template-columns: minmax(280px, 34%) minmax(0, 1fr);
   }
 
-  .pagina-jogo .cover-image {
+  .pagina-jogo .cover-gallery {
     width: 100%;
+    height: auto;
+    aspect-ratio: 403 / 508;
   }
 
   .pagina-jogo .game-facts,
@@ -1499,7 +1586,7 @@ dd {
     grid-template-columns: 1fr;
   }
 
-  .pagina-jogo .cover-image {
+  .pagina-jogo .cover-gallery {
     max-width: 403px;
     justify-self: center;
   }
@@ -1535,22 +1622,268 @@ dd {
     white-space: nowrap;
   }
 
-  .pagina-jogo .cover-image {
-    height: auto;
-    aspect-ratio: 403 / 508;
-  }
-
   .pagina-jogo .game-card,
   .pagina-jogo .academic-card {
     padding: 20px;
   }
 
-  .pagina-jogo .game-header h1 {
+  .pagina-jogo .game-header :is(h1, h2) {
     font-size: 28px;
     line-height: 38px;
   }
 
   .pagina-jogo .guide-links {
     grid-template-columns: 1fr;
+  }
+}
+
+/* RODAPÉ: aviso institucional e apoio */
+
+/* Rodapé todo branco, como o menu superior */
+.site-footer {
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.footer-top {
+  padding: 48px 0;
+}
+
+.footer-notice {
+  max-width: 880px;
+}
+
+.footer-notice h2 {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+.footer-notice p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Única linha divisória entre o aviso e o apoio */
+.footer-support {
+  border-top: 1px solid color-mix(in srgb, var(--muted) 50%, transparent);
+}
+
+.footer-support-inner {
+  display: flex;
+  min-height: 80px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-block: 20px;
+  text-align: center;
+}
+
+.footer-support-label {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center; /* centraliza as logos entre si */
+  gap: 16px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-logos li {
+  display: flex;
+  align-items: center;
+}
+
+.footer-logos img {
+  width: auto;
+  height: 40px;
+  object-fit: contain;
+}
+
+@media (max-width: 720px) {
+  .footer-top {
+    padding: 40px 0;
+  }
+
+  .footer-support-inner {
+    align-items: center;
+    gap: 16px;
+    padding-block: 20px;
+  }
+}
+
+/* LOGO NA PÁGINA INICIAL E TÍTULO NO MENU SUPERIOR */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+
+.hero .hero-logo {
+  margin-bottom: 20px;
+  font-size: clamp(28px, 4vw, 44px);   /* antes: clamp(40px, 6vw, 64px) */
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.hero-logo .brand-mark {
+  width: 1.47em;      /* símbolo ~1,9x a altura das letras, como na imagem */
+  height: 1.47em;
+  border-radius: 0;
+}
+
+.hero-logo .logo {
+  gap: 0.16em;        /* espaço entre o símbolo e o texto */
+}
+
+/* Título no lugar da logo, no menu superior */
+.brand-title {
+  max-width: 440px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+@media (max-width: 720px) {
+  .brand-title {
+    max-width: 100%;
+    font-size: 15px;
+  }
+}
+
+/* Título da seção Conteúdos de apoio (Home e tela do jogo) */
+#titulo-apoio {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+/* TÍTULO CLICÁVEL NOS RESULTADOS */
+
+.result-title-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.result-title-button:hover {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+
+/* OVERLAY DO JOGO */
+
+.modal-jogo {
+  width: min(1120px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: var(--background);
+  color: var(--text);
+  box-shadow: 0 24px 64px rgb(15 23 42 / 30%);
+  overflow: hidden;
+}
+
+.modal-jogo::backdrop {
+  background: rgb(15 23 42 / 60%);
+}
+
+body:has(dialog.modal-jogo[open]) {
+  overflow: hidden;
+}
+
+.modal-jogo__corpo {
+  display: flex;
+  max-height: calc(100dvh - 32px);
+  flex-direction: column;
+}
+
+.modal-jogo__topo,
+.modal-jogo__rodape {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--surface);
+}
+
+.modal-jogo__topo {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-jogo__rodape {
+  justify-content: flex-end;
+  border-top: 1px solid var(--border);
+}
+
+.modal-jogo__x {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.modal-jogo__x:hover {
+  background: var(--soft);
+}
+
+.modal-jogo__conteudo {
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.pagina-jogo--modal {
+  padding: 0;
+}
+
+@media (max-width: 560px) {
+  .modal-jogo__topo,
+  .modal-jogo__rodape {
+    padding: 12px 16px;
+  }
+
+  .modal-jogo__conteudo {
+    padding: 16px;
+  }
+
+  .modal-jogo__rodape {
+    flex-direction: column-reverse;
+  }
+
+  .modal-jogo__rodape .button {
+    width: 100%;
   }
 }
