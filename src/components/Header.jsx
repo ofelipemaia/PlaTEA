@@ -13,7 +13,6 @@ export default function Header() {
         <nav className="main-nav" aria-label="Navegação principal">
           <NavLink to="/resultados">Pesquisar</NavLink>
           <NavLink to="/conteudo-apoio">Conteúdos de apoio</NavLink>
-          <Link to="/#sobre">Sobre</Link>
         </nav>
       </div>
     </header>

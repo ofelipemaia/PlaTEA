@@ -31,10 +31,6 @@ export default function ConteudosApoio({ mostrarCabecalho = false }) {
             </h3>
 
             <p>{item.descricao}</p>
-
-            <Link className="text-button" to={`/conteudos/${item.id}`}>
-              Abrir
-            </Link>
           </article>
         ))}
       </div>

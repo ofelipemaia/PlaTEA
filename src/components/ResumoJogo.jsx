@@ -30,7 +30,13 @@ function CapaJogo({ jogo }) {
   )
 }
 
-export default function ResumoJogo({ jogo, TituloTag = 'h1', idTitulo }) {
+// mostrarAcesso: false esconde o bloco "Acesso ao Jogo" (usado no overlay).
+export default function ResumoJogo({
+  jogo,
+  TituloTag = 'h1',
+  idTitulo,
+  mostrarAcesso = true,
+}) {
   const faixas = semPadrao(jogo.faixasEtarias)
   const idadeConhecida = !ehValorPadrao(jogo.idade)
   const faixaEtaria =
@@ -79,41 +85,43 @@ export default function ResumoJogo({ jogo, TituloTag = 'h1', idTitulo }) {
           </div>
         </dl>
 
-        <div className="access-block">
-          <h2>Acesso ao Jogo</h2>
+        {mostrarAcesso && (
+          <div className="access-block">
+            <h2>Acesso ao Jogo</h2>
 
-          <div className="action-row">
-            {temLink(jogo.linkAcesso) ? (
-              <a
-                className="primary-action"
-                href={jogo.linkAcesso}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Acessar Jogo
-                <IconeLinkExterno />
-              </a>
-            ) : (
-              <span className="primary-action is-disabled" aria-disabled="true">
-                Acesso indisponível
-              </span>
-            )}
+            <div className="action-row">
+              {temLink(jogo.linkAcesso) ? (
+                <a
+                  className="primary-action"
+                  href={jogo.linkAcesso}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Acessar Jogo
+                  <IconeLinkExterno />
+                </a>
+              ) : (
+                <span className="primary-action is-disabled" aria-disabled="true">
+                  Acesso indisponível
+                </span>
+              )}
 
-            {temLink(jogo.linkArtigo) && (
-              <a
-                className="secondary-action"
-                href={jogo.linkArtigo}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Ler artigo científico
-                <IconeLinkExterno />
-              </a>
-            )}
+              {temLink(jogo.linkArtigo) && (
+                <a
+                  className="secondary-action"
+                  href={jogo.linkArtigo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ler artigo científico
+                  <IconeLinkExterno />
+                </a>
+              )}
+            </div>
+
+            {!temLink(jogo.linkAcesso) && <p className="access-note">{jogo.linkAcesso}</p>}
           </div>
-
-          {!temLink(jogo.linkAcesso) && <p className="access-note">{jogo.linkAcesso}</p>}
-        </div>
+        )}
       </article>
     </div>
   )

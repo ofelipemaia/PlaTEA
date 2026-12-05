@@ -38,7 +38,12 @@ export default function ModalJogo({ jogo, aoFechar }) {
 
         <div className="modal-jogo__conteudo">
           <div className="pagina-jogo pagina-jogo--modal">
-            <ResumoJogo jogo={jogo} TituloTag="h2" idTitulo={idTitulo} />
+            <ResumoJogo
+              jogo={jogo}
+              TituloTag="h2"
+              idTitulo={idTitulo}
+              mostrarAcesso={false}
+            />
           </div>
         </div>
 
