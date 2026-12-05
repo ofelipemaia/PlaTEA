@@ -335,6 +335,10 @@ input::placeholder {
   font-size: 20px;
 }
 
+.page-apoio {
+  padding: 32px 0 64px;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1886,4 +1890,139 @@ body:has(dialog.modal-jogo[open]) {
   .modal-jogo__rodape .button {
     width: 100%;
   }
+}
+
+/* PÁGINA DE CONTEÚDO (cole no final do styles.css) */
+
+.pagina-conteudo .conteudo-card {
+  display: flex;
+  max-width: 880px;
+  flex-direction: column;
+  gap: 28px;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgb(15 23 42 / 5%);
+}
+
+.pagina-conteudo .conteudo-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pagina-conteudo .conteudo-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 44px;
+}
+
+.pagina-conteudo .conteudo-autores {
+  color: #475569;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.pagina-conteudo .conteudo-rotulo {
+  display: block;
+  margin-bottom: 2px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.pagina-conteudo .conteudo-resumo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pagina-conteudo .conteudo-resumo h2 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.pagina-conteudo .conteudo-acoes {
+  display: flex;
+}
+
+.pagina-conteudo .conteudo-acao {
+  display: inline-flex;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 24px;
+  border: 1px solid #0f172a;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.pagina-conteudo a.conteudo-acao:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.12);
+  text-decoration: none;
+}
+
+.pagina-conteudo .conteudo-acao.is-disabled {
+  border-color: #e2e8f0;
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+@media (max-width: 560px) {
+  .pagina-conteudo .conteudo-card {
+    padding: 20px;
+  }
+
+  .pagina-conteudo .conteudo-header h1 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .pagina-conteudo .conteudo-acao {
+    width: 100%;
+  }
+}
+
+.support-card h3 a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #cbd5e1;
+  text-underline-offset: 4px;
+}
+
+.support-card h3 a:hover {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+
+/* Caminho de navegação da página "Conteúdos de apoio" */
+.page-apoio .breadcrumbs,
+.page-apoio .breadcrumb-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-apoio .breadcrumbs {
+  margin-bottom: 24px;
+  color: #475569;
+  font-size: 12px;
+}
+
+.page-apoio .breadcrumbs a {
+  color: inherit;
+}
+
+.page-apoio .breadcrumbs > span:last-child {
+  color: #0f172a;
 }

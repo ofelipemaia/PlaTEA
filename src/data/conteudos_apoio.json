@@ -1,0 +1,16 @@
+[
+  {
+    "id": "C1",
+    "titulo": "Título do primeiro conteúdo (exemplo: troque pelo real)",
+    "autores": ["Nome Sobrenome", "Nome Sobrenome"],
+    "resumo": "Primeiro parágrafo do resumo.\n\nSegundo parágrafo do resumo, separado por uma linha em branco.",
+    "linkOriginal": "https://exemplo.com.br/conteudo-1"
+  },
+  {
+    "id": "C2",
+    "titulo": "Título do segundo conteúdo (exemplo: troque pelo real)",
+    "autores": ["Nome Sobrenome"],
+    "resumo": "Resumo do segundo conteúdo.",
+    "linkOriginal": "https://exemplo.com.br/conteudo-2"
+  }
+]

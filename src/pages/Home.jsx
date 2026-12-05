@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router'
-import ConteudosApoio from '../components/ConteudosApoio'
 import Logo from '../components/Logo'
 
 
@@ -54,7 +53,7 @@ export default function Home() {
       {/* depois */}
       <h1 id="titulo" className="hero-logo">
         <Logo />
-    </h1>
+  </h1>
 
         <p className="hero-description">
           Encontre e selecione jogos educacionais para estudantes com TEA, considerando suas necessidades e especificidades. 
@@ -105,9 +104,7 @@ export default function Home() {
         </div>
       </section>
 
-        
-
-      <ConteudosApoio />
+      
     </>
   )
 }
